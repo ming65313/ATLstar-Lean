@@ -1,0 +1,54 @@
+name = "atlstar_nonfinite"
+version = "0.2.0"
+defaultTargets = ["ATLstarNonfiniteAudit"]
+
+[[lean_lib]]
+name = "ATLstarNonfiniteSupport"
+roots = [
+  "ATLstarNonfiniteSupport.ATLCore",
+  "ATLstarNonfiniteSupport.ATLSemantics",
+  "ATLstarNonfiniteSupport.ATLStrategy",
+  "ATLstarNonfiniteSupport.CTLCompression",
+  "ATLstarNonfiniteSupport.CTLAdmissible",
+]
+
+[[lean_lib]]
+name = "ATLstarReduction"
+roots = ["ATLstarReduction"]
+
+[[lean_lib]]
+name = "ATLstarMultiAgentLemmas"
+roots = ["ATLstarMultiAgentLemmas"]
+
+[[lean_lib]]
+name = "ATLstarNonfiniteAudit"
+roots = ["ATLstarNonfiniteAudit"]
+
+
+[[lean_lib]]
+name = "ATLstarMultiAgentSemantics"
+roots = ["ATLstarMultiAgentSemantics"]
+
+[[lean_lib]]
+name = "ATLstarMultiAgentSplice"
+roots = ["ATLstarMultiAgentSplice"]
+
+[[lean_lib]]
+name = "ATLstarMultiAgentCut"
+roots = ["ATLstarMultiAgentCut"]
+
+[[lean_lib]]
+name = "ATLstarMultiAgentEncoding"
+roots = ["ATLstarMultiAgentEncoding"]
+
+[[lean_lib]]
+name = "ATLstarMultiAgentTransfer"
+roots = ["ATLstarMultiAgentTransfer"]
+
+[[lean_lib]]
+name = "ATLstarMultiAgentResolve"
+roots = ["ATLstarMultiAgentResolve"]
+
+[[lean_lib]]
+name = "ATLstarMultiAgentRealization"
+roots = ["ATLstarMultiAgentRealization"]

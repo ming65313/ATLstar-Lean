@@ -1,0 +1,12 @@
+name = "ctlstar_nonfinite"
+version = "0.1.0"
+defaultTargets = ["CTLstarNonfiniteAudit"]
+[[lean_lib]]
+name = "CTLstarCompression"
+roots = ["CTLstarCompression"]
+[[lean_lib]]
+name = "CTLstarAdmissible"
+roots = ["CTLstarAdmissible"]
+[[lean_lib]]
+name = "CTLstarNonfiniteAudit"
+roots = ["CTLstarNonfiniteAudit"]

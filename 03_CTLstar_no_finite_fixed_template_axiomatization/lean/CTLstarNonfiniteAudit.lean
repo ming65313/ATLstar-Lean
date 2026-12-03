@@ -1,0 +1,10 @@
+import CTLstarAdmissible
+
+#check CTLstarCompression.no_finite_axiom_basis
+#check CTLstarAdmissible.nonfinite_admissible
+#check CTLstarAdmissible.no_finite_sound_complete
+
+#print axioms CTLstarCompression.no_finite_axiom_basis
+#print axioms CTLstarAdmissible.admissible_preserves_hybrid
+#print axioms CTLstarAdmissible.nonfinite_admissible
+#print axioms CTLstarAdmissible.no_finite_sound_complete

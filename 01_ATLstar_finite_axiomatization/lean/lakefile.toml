@@ -1,0 +1,347 @@
+name = "atlstar"
+version = "0.1.0"
+defaultTargets = ["ATLstarMain", "ATLstarChecker", "ATLstarSemantics", "ATLstarAudit"]
+
+[[lean_lib]]
+name = "ATLstarMain"
+roots = ["ATLstarMain"]
+
+[[lean_lib]]
+name = "ATLstarChecker"
+roots = ["ATLstarChecker"]
+
+[[lean_lib]]
+name = "ATLstarSemantics"
+roots = ["ATLstarSemantics"]
+
+[[lean_lib]]
+name = "ATLstarActions"
+roots = ["ATLstarActions"]
+
+[[lean_lib]]
+name = "ATLstarModal"
+roots = ["ATLstarModal"]
+
+[[lean_lib]]
+name = "ATLstarSplicing"
+roots = ["ATLstarSplicing"]
+
+[[lean_lib]]
+name = "ATLstarPropositional"
+roots = ["ATLstarPropositional"]
+
+[[lean_lib]]
+name = "ATLstarProjection"
+roots = ["ATLstarProjection"]
+
+[[lean_lib]]
+name = "ATLstarMemory"
+roots = ["ATLstarMemory"]
+
+[[lean_lib]]
+name = "ATLstarMetatheory"
+roots = ["ATLstarMetatheory"]
+
+[[lean_lib]]
+name = "ATLstarProofData"
+roots = ["ATLstarProofData"]
+
+[[lean_lib]]
+name = "ATLstarLTL"
+roots = ["ATLstarLTL"]
+
+[[lean_lib]]
+name = "ATLstarCertificates"
+roots = ["ATLstarCertificates"]
+
+[[lean_lib]]
+name = "ATLstarAttractor"
+roots = ["ATLstarAttractor"]
+
+[[lean_lib]]
+name = "ATLstarRealization"
+roots = ["ATLstarRealization"]
+
+[[lean_lib]]
+name = "ATLstarEffectivity"
+roots = ["ATLstarEffectivity"]
+
+[[lean_lib]]
+name = "ATLstarTransfinite"
+roots = ["ATLstarTransfinite"]
+
+[[lean_lib]]
+name = "ATLstarWitnessRun"
+roots = ["ATLstarWitnessRun"]
+
+[[lean_lib]]
+name = "ATLstarWitnessTruth"
+roots = ["ATLstarWitnessTruth"]
+
+[[lean_lib]]
+name = "ATLstarConsistency"
+roots = ["ATLstarConsistency"]
+
+[[lean_lib]]
+name = "ATLstarWellOrder"
+roots = ["ATLstarWellOrder"]
+
+[[lean_lib]]
+name = "ATLstarDominions"
+roots = ["ATLstarDominions"]
+
+[[lean_lib]]
+name = "ATLstarSubgames"
+roots = ["ATLstarSubgames"]
+
+[[lean_lib]]
+name = "ATLstarParity"
+roots = ["ATLstarParity"]
+
+[[lean_lib]]
+name = "ATLstarProduct"
+roots = ["ATLstarProduct"]
+
+[[lean_lib]]
+name = "ATLstarWitnessCopy"
+roots = ["ATLstarWitnessCopy"]
+
+[[lean_lib]]
+name = "ATLstarSoundness"
+roots = ["ATLstarSoundness"]
+
+[[lean_lib]]
+name = "ATLstarFairWalk"
+roots = ["ATLstarFairWalk"]
+
+[[lean_lib]]
+name = "ATLstarLTLFinite"
+roots = ["ATLstarLTLFinite"]
+
+[[lean_lib]]
+name = "ATLstarBooleanReasoning"
+roots = ["ATLstarBooleanReasoning"]
+
+[[lean_lib]]
+name = "ATLstarTemporalDerivations"
+roots = ["ATLstarTemporalDerivations"]
+
+[[lean_lib]]
+name = "ATLstarCanonicalTypes"
+roots = ["ATLstarCanonicalTypes"]
+
+[[lean_lib]]
+name = "ATLstarLTLCompleteness"
+roots = ["ATLstarLTLCompleteness"]
+
+[[lean_lib]]
+name = "ATLstarCertificateProof"
+roots = ["ATLstarCertificateProof"]
+
+[[lean_lib]]
+name = "ATLstarPureCalculus"
+roots = ["ATLstarPureCalculus"]
+
+[[lean_lib]]
+name = "ATLstarCertificateLanguages"
+roots = ["ATLstarCertificateLanguages"]
+
+[[lean_lib]]
+name = "ATLstarMuller"
+roots = ["ATLstarMuller"]
+
+[[lean_lib]]
+name = "ATLstarMarkedPositions"
+roots = ["ATLstarMarkedPositions"]
+
+[[lean_lib]]
+name = "ATLstarOrderedAttempts"
+roots = ["ATLstarOrderedAttempts"]
+
+[[lean_lib]]
+name = "ATLstarMarkProjection"
+roots = ["ATLstarMarkProjection"]
+
+[[lean_lib]]
+name = "ATLstarProjectedRun"
+roots = ["ATLstarProjectedRun"]
+
+[[lean_lib]]
+name = "ATLstarQuantifiedPositions"
+roots = ["ATLstarQuantifiedPositions"]
+
+[[lean_lib]]
+name = "ATLstarLocalDivisor"
+roots = ["ATLstarLocalDivisor"]
+
+[[lean_lib]]
+name = "ATLstarSampling"
+roots = ["ATLstarSampling"]
+
+[[lean_lib]]
+name = "ATLstarRecurringFormula"
+roots = ["ATLstarRecurringFormula"]
+
+[[lean_lib]]
+name = "ATLstarPrefixSegments"
+roots = ["ATLstarPrefixSegments"]
+
+[[lean_lib]]
+name = "ATLstarTransitionMonoid"
+roots = ["ATLstarTransitionMonoid"]
+
+[[lean_lib]]
+name = "ATLstarPrefixFormula"
+roots = ["ATLstarPrefixFormula"]
+
+[[lean_lib]]
+name = "ATLstarTableToLTL"
+roots = ["ATLstarTableToLTL"]
+
+[[lean_lib]]
+name = "ATLstarNumberedTemplates"
+roots = ["ATLstarNumberedTemplates"]
+
+[[lean_lib]]
+name = "ATLstarRecentVisits"
+roots = ["ATLstarRecentVisits"]
+
+[[lean_lib]]
+name = "ATLstarAppearanceMonitor"
+roots = ["ATLstarAppearanceMonitor"]
+
+[[lean_lib]]
+name = "ATLstarMullerNumbering"
+roots = ["ATLstarMullerNumbering"]
+
+[[lean_lib]]
+name = "ATLstarGoalCertificate"
+roots = ["ATLstarGoalCertificate"]
+
+[[lean_lib]]
+name = "ATLstarStrategicGoal"
+roots = ["ATLstarStrategicGoal"]
+
+[[lean_lib]]
+name = "ATLstarCoalitionReports"
+roots = ["ATLstarCoalitionReports"]
+
+[[lean_lib]]
+name = "ATLstarGameForm"
+roots = ["ATLstarGameForm"]
+
+[[lean_lib]]
+name = "ATLstarFiniteArena"
+roots = ["ATLstarFiniteArena"]
+
+[[lean_lib]]
+name = "ATLstarModalDerivations"
+roots = ["ATLstarModalDerivations"]
+
+[[lean_lib]]
+name = "ATLstarFineTypes"
+roots = ["ATLstarFineTypes"]
+
+[[lean_lib]]
+name = "ATLstarTypePowers"
+roots = ["ATLstarTypePowers"]
+
+[[lean_lib]]
+name = "ATLstarTypeSuccessors"
+roots = ["ATLstarTypeSuccessors"]
+
+[[lean_lib]]
+name = "ATLstarTypeGame"
+roots = ["ATLstarTypeGame"]
+
+[[lean_lib]]
+name = "ATLstarTypePolicies"
+roots = ["ATLstarTypePolicies"]
+
+[[lean_lib]]
+name = "ATLstarTypeModel"
+roots = ["ATLstarTypeModel"]
+
+[[lean_lib]]
+name = "ATLstarStrategicSubformulas"
+roots = ["ATLstarStrategicSubformulas"]
+
+[[lean_lib]]
+name = "ATLstarWitnessIteration"
+roots = ["ATLstarWitnessIteration"]
+
+[[lean_lib]]
+name = "ATLstarRestoreTruth"
+roots = ["ATLstarRestoreTruth"]
+
+[[lean_lib]]
+name = "ATLstarFiniteConjunctions"
+roots = ["ATLstarFiniteConjunctions"]
+
+[[lean_lib]]
+name = "ATLstarWitnessNormalForm"
+roots = ["ATLstarWitnessNormalForm"]
+
+[[lean_lib]]
+name = "ATLstarNormalRealization"
+roots = ["ATLstarNormalRealization"]
+
+[[lean_lib]]
+name = "ATLstarLocalTruth"
+roots = ["ATLstarLocalTruth"]
+
+[[lean_lib]]
+name = "ATLstarNumberRegister"
+roots = ["ATLstarNumberRegister"]
+
+[[lean_lib]]
+name = "ATLstarRegisterRun"
+roots = ["ATLstarRegisterRun"]
+
+[[lean_lib]]
+name = "ATLstarMonitorCoding"
+roots = ["ATLstarMonitorCoding"]
+
+[[lean_lib]]
+name = "ATLstarMonitorAcceptance"
+roots = ["ATLstarMonitorAcceptance"]
+
+[[lean_lib]]
+name = "ATLstarNumberedContext"
+roots = ["ATLstarNumberedContext"]
+
+[[lean_lib]]
+name = "ATLstarSelectedRealization"
+roots = ["ATLstarSelectedRealization"]
+
+[[lean_lib]]
+name = "ATLstarUniverseLift"
+roots = ["ATLstarUniverseLift"]
+
+[[lean_lib]]
+name = "ATLstarSelectionCompleteness"
+roots = ["ATLstarSelectionCompleteness"]
+
+[[lean_lib]]
+name = "ATLstarCounterplay"
+roots = ["ATLstarCounterplay"]
+
+[[lean_lib]]
+name = "ATLstarCounterMemory"
+roots = ["ATLstarCounterMemory"]
+
+[[lean_lib]]
+name = "ATLstarCounterPath"
+roots = ["ATLstarCounterPath"]
+
+[[lean_lib]]
+name = "ATLstarCompleteness"
+roots = ["ATLstarCompleteness"]
+
+[[lean_lib]]
+name = "ATLstarProofEnumeration"
+roots = ["ATLstarProofEnumeration"]
+
+[[lean_lib]]
+name = "ATLstarAudit"
+roots = ["ATLstarAudit"]

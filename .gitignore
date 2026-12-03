@@ -1,0 +1,8 @@
+**/.lake/
+**/logs/
+**/tools/
+**/downloads/
+**/deliverables/
+*.olean
+*.ilean
+*.trace

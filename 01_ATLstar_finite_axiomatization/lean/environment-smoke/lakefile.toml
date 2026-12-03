@@ -1,0 +1,7 @@
+name = "environment_smoke"
+version = "0.1.0"
+defaultTargets = ["EnvironmentCheck"]
+
+[[lean_lib]]
+name = "EnvironmentCheck"
+roots = ["EnvironmentCheck"]
