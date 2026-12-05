@@ -1,14 +1,14 @@
 # ATL* and CTL* in Lean 4
 
-This repository contains three independent Lean formalizations. One verifies a concrete calculus for ATL*. The other two address whether all valid formulas of ATL* or CTL* can be derived using finitely many fixed rule templates and theorem-level uniform substitution.
+This repository contains three independent Lean formalizations. One verifies a concrete Hilbert-style axiomatization of ATL*. The other two address whether all valid formulas of ATL* or CTL* can be derived using finitely many fixed rule schemas and theorem-level uniform substitution.
 
 ## Results
 
-### 01. A finite calculus for ATL*
+### 01. A finite axiomatization of ATL*
 
-For every fixed positive finite number of agents, `ATLstar.mainClaim` proves soundness and completeness of a calculus in the original ATL* language under perfect-information, perfect-recall, pure-strategy semantics on concurrent game structures. It also proves that derivability is equivalent to the existence of a finite proof accepted by the checker, and that validity on finite concurrent game structures is equivalent to unrestricted validity.
+For every fixed positive finite number of agents, `ATLstar.mainClaim` proves soundness and completeness of this axiomatic system in the original ATL* language under perfect-information, perfect-recall, pure-strategy semantics on concurrent game structures. It also proves that derivability is equivalent to the existence of a finite proof accepted by a proof checker, and that validity on finite concurrent game structures is equivalent to unrestricted validity.
 
-The calculus has 27 axiom schemata and seven kinds of inference rule. Its memory and witness-substitution rules use finite parameters, including update tables and automaton transition tables.
+This Hilbert-style axiom system consists of 27 axiom schemata and seven kinds of inference rules. Its memory and witness-substitution rules are parameterized by finite data, including update tables and automaton transition tables.
 
 - [Syntax, semantics, rule definitions, and the proof checker](01_ATLstar_finite_axiomatization/lean/ATLstarMain.lean)
 - [Soundness](01_ATLstar_finite_axiomatization/lean/ATLstarSoundness.lean)
