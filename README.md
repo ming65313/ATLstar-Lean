@@ -2,6 +2,8 @@
 
 This repository contains four independent Lean formalizations. Projects 01 and 04 give Hilbert-style axiomatizations of original ATL* and ATL* with past, respectively. Projects 02 and 03 establish lower bounds for systems with finitely many fixed rule schemas and theorem-level uniform substitution in the original languages of ATL* and CTL*, respectively.
 
+For full definitions, axiom lists, and proof sketches, see the accompanying [Research Note (PDF)](./research_note.pdf).
+
 ## Results
 
 ### 01. A finite axiomatization of ATL*
