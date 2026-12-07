@@ -1,14 +1,14 @@
 # ATL* and CTL* in Lean 4
 
-This repository contains four independent Lean formalizations. Projects 01 and 04 give Hilbert-style axiomatic systems for ATL* in its original language and with past, respectively. Projects 02 and 03 give fixed-template lower bounds for the original languages of ATL* and CTL*.
+This repository contains four independent Lean formalizations. Projects 01 and 04 give Hilbert-style axiomatizations of original ATL* and ATL* with past, respectively. Projects 02 and 03 establish lower bounds for systems with finitely many fixed rule schemas and theorem-level uniform substitution in the original languages of ATL* and CTL*, respectively.
 
 ## Results
 
-### 01. A finite calculus for ATL*
+### 01. A finite axiomatization of ATL*
 
-For every fixed positive finite number of agents, `ATLstar.mainClaim` proves soundness and completeness of a calculus in the original ATL* language under perfect-information, perfect-recall, pure-strategy semantics on concurrent game structures. It also proves that derivability is equivalent to the existence of a finite proof accepted by the checker, and that validity on finite concurrent game structures is equivalent to unrestricted validity.
+For every fixed positive finite number of agents, `ATLstar.mainClaim` proves soundness and completeness of this axiomatic system in the original ATL* language under perfect-information, perfect-recall, pure-strategy semantics on concurrent game structures. It also proves that derivability is equivalent to the existence of a finite proof accepted by a proof checker, and that validity on finite concurrent game structures is equivalent to unrestricted validity.
 
-The calculus has 27 axiom schemata and seven kinds of inference rule. Its memory and witness-substitution rules use finite parameters, including update tables and automaton transition tables.
+This Hilbert-style axiom system consists of 27 axiom schemata and seven kinds of inference rules. Its memory and witness-substitution rules are parameterized by finite data, including update tables and automaton transition tables.
 
 - [Syntax, semantics, rule definitions, and the proof checker](01_ATLstar_finite_axiomatization/lean/ATLstarMain.lean)
 - [Soundness](01_ATLstar_finite_axiomatization/lean/ATLstarSoundness.lean)
