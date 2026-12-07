@@ -1,6 +1,6 @@
 # ATL* and CTL* in Lean 4
 
-This repository contains three independent Lean formalizations. One verifies a concrete calculus for ATL*. The other two address whether all valid formulas of ATL* or CTL* can be derived using finitely many fixed rule templates and theorem-level uniform substitution.
+This repository contains four independent Lean formalizations. Projects 01 and 04 give Hilbert-style axiomatic systems for ATL* in its original language and with past, respectively. Projects 02 and 03 give fixed-template lower bounds for the original languages of ATL* and CTL*.
 
 ## Results
 
@@ -31,13 +31,20 @@ A fixed template specifies a finite list of premises and one conclusion in advan
 - [CTL* syntax, path compression, and the separating formula](03_CTLstar_no_finite_fixed_template_axiomatization/lean/CTLstarCompression.lean)
 - [The theorem-admissible case and the main theorem](03_CTLstar_no_finite_fixed_template_axiomatization/lean/CTLstarAdmissible.lean)
 
+### 04. A finite fixed-template axiomatization of ATL* with past
+
+For every fixed positive finite number of agents, `ATLstarPast.PastCompleteness.main_theorem` proves soundness under history-preserving concurrent game semantics and weak completeness for both original ATL* and its extension with previous \(Y\) and since \(S\). Original-language validity uses the standard perfect-information, perfect-recall, pure-strategy semantics. Proofs of original-language formulas may use past operators in intermediate lines.
+
+- [Standalone project and build instructions](04_ATLstar_with_past_fixed_template_axiomatization/README.md)
+- [Soundness and completeness theorems](04_ATLstar_with_past_fixed_template_axiomatization/lean/ATLstarPast/PastCompleteness.lean)
+
 ## Lean version and dependencies
 
 Each `lean/lean-toolchain` pins `leanprover/lean4:v4.36.0`. Install Elan and make `lean` and `lake` available on `PATH`. Each Lake project builds independently with Lean and its standard library. The mathematical support for project 02 is included in its `lean/ATLstarNonfiniteSupport/` directory.
 
 ## Build and audit
 
-To build and audit all three projects from the repository root in PowerShell, run the following command.
+To build and audit all four projects from the repository root in PowerShell, run the following command.
 
 ```powershell
 .\scripts\check-all.ps1
@@ -58,6 +65,7 @@ lake env lean ATLstarAudit.lean
 | 01 | [ATLstarAudit.lean](01_ATLstar_finite_axiomatization/lean/ATLstarAudit.lean) |
 | 02 | [ATLstarNonfiniteAudit.lean](02_ATLstar_no_finite_fixed_template_axiomatization/lean/ATLstarNonfiniteAudit.lean) |
 | 03 | [CTLstarNonfiniteAudit.lean](03_CTLstar_no_finite_fixed_template_axiomatization/lean/CTLstarNonfiniteAudit.lean) |
+| 04 | [ATLstarPastAudit.lean](04_ATLstar_with_past_fixed_template_axiomatization/lean/ATLstarPastAudit.lean) |
 
 The audit modules check theorem statements and use `#print axioms` to report their axiom dependencies. The PowerShell scripts write build and audit logs to each project's `logs/` directory.
 

@@ -1,0 +1,6 @@
+name = "atlstar_past"
+version = "0.1.0"
+defaultTargets = ["ATLstarPast"]
+
+[[lean_lib]]
+name = "ATLstarPast"
