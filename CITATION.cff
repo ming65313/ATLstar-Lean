@@ -1,0 +1,8 @@
+cff-version: "1.2.0"
+message: "If you use these Lean formalizations in your research, please cite this repository."
+type: software
+title: "ATL* and CTL* in Lean 4"
+authors:
+  - given-names: "Mingzheng"
+    family-names: "Lu"
+url: "https://github.com/ming65313/ATLstar-Lean"
