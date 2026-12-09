@@ -72,3 +72,20 @@ lake env lean ATLstarAudit.lean
 The audit modules check theorem statements and use `#print axioms` to report their axiom dependencies. The PowerShell scripts write build and audit logs to each project's `logs/` directory.
 
 In VS Code, open the `lean/` directory of the project you want to work on and enable the Lean 4 extension. Each project also includes a `.code-workspace` file.
+
+## Citation
+
+If you use these Lean formalizations in your research, please cite this repository.
+
+> Mingzheng Lu. *ATL\* and CTL\* in Lean 4*. [GitHub repository](https://github.com/ming65313/ATLstar-Lean).
+
+Machine-readable citation metadata is available in [CITATION.cff](./CITATION.cff).
+
+```bibtex
+@misc{lu-atlstar-lean,
+  author       = {Lu, Mingzheng},
+  title        = {{ATL*} and {CTL*} in {Lean 4}},
+  howpublished = {GitHub repository},
+  url          = {https://github.com/ming65313/ATLstar-Lean}
+}
+```
