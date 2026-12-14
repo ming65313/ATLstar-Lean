@@ -1,0 +1,9 @@
+name = "atlstaropt"
+defaultTargets = ["ATLstarOpt"]
+
+[[require]]
+name = "atlstar"
+path = "../../01_ATLstar_finite_axiomatization/lean"
+
+[[lean_lib]]
+name = "ATLstarOpt"

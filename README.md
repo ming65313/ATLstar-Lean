@@ -1,8 +1,16 @@
 # ATL* and CTL* in Lean 4
 
-This repository contains four independent Lean formalizations. Projects 01 and 04 give Hilbert-style axiomatizations of original ATL* and ATL* with past, respectively. Projects 02 and 03 establish lower bounds for systems with finitely many fixed rule schemas and theorem-level uniform substitution in the original languages of ATL* and CTL*, respectively.
+This repository contains five Lean formalizations. Projects 01 and 04 give Hilbert-style axiomatizations of original ATL* and ATL* with past, respectively. Projects 02 and 03 establish lower bounds for systems with finitely many fixed rule schemas and theorem-level uniform substitution in the original languages of ATL* and CTL*, respectively.
 
-For full definitions, axiom lists, and proof sketches, see the accompanying [Research Note (PDF)](./research_note.pdf).
+Project 05 gives a second calculus for original ATL* with a terminating proof-or-countermodel search.
+
+For definitions, axiom lists, and proof sketches for projects 01–05, see the accompanying [Research Note (PDF)](./research_note.pdf).
+
+## Interactive proofs
+
+Open the [Project 05 provability checker](docs/opt/index.html), choose the agent count and enter a formula. **Decide provability** solves an LTL synthesis game and extracts a Hilbert proof or a finite voting countermodel. **Show Proof** links each line to its premises. Download the full text or a Lean replay file. On a negative result the page shows the transition table and a falsifying path. The browser displays automaton and game sizes, controller states and proof extraction statistics. Large instances can exhaust browser resources.
+
+The [original theorem generator](docs/index.html) uses the calculus from Project 01.
 
 ## Results
 
@@ -40,13 +48,22 @@ For every fixed positive finite number of agents, `ATLstarPast.PastCompleteness.
 - [Standalone project and build instructions](04_ATLstar_with_past_fixed_template_axiomatization/README.md)
 - [Soundness and completeness theorems](04_ATLstar_with_past_fixed_template_axiomatization/lean/ATLstarPast/PastCompleteness.lean)
 
+### 05. ATL* with a start-and-continue witness rule
+
+`ATLstar.Opt.mainTheorem` proves soundness, weak completeness, finite-model equivalence, and a normal form with one witness step followed by one memory step. It also verifies a terminating proof-or-countermodel search. The checker has a polynomial structural work bound. Given a controller size bound, the quantitative results bound the extracted formulas, their linear type spaces and the number of strict deletion rounds.
+
+**Lean formalization of the end-to-end doubly exponential time bound remains unfinished.** The web application implements the manuscript’s game and proof construction. The terminating Lean procedure enumerates certificates and countermodels. A verified time analysis still needs bounded synthesis and explicit proof generation in Lean.
+
+- [Project guide and quantitative scope](05_ATLstar_double_exponential_proof_construction/README.md)
+- [Main theorem](05_ATLstar_double_exponential_proof_construction/lean/ATLstarOpt.lean)
+
 ## Lean version and dependencies
 
-Each `lean/lean-toolchain` pins `leanprover/lean4:v4.36.0`. Install Elan and make `lean` and `lake` available on `PATH`. Each Lake project builds independently with Lean and its standard library. The mathematical support for project 02 is included in its `lean/ATLstarNonfiniteSupport/` directory.
+Each `lean/lean-toolchain` pins `leanprover/lean4:v4.36.0`. Install Elan and make `lean` and `lake` available on `PATH`. Projects 01–04 build independently. Project 05 depends on project 01 through a relative Lake path. The mathematical support for project 02 is included in its `lean/ATLstarNonfiniteSupport/` directory.
 
 ## Build and audit
 
-To build and audit all four projects from the repository root in PowerShell, run the following command.
+To build and audit all five projects from the repository root in PowerShell, run the following command.
 
 ```powershell
 .\scripts\check-all.ps1
@@ -68,6 +85,7 @@ lake env lean ATLstarAudit.lean
 | 02 | [ATLstarNonfiniteAudit.lean](02_ATLstar_no_finite_fixed_template_axiomatization/lean/ATLstarNonfiniteAudit.lean) |
 | 03 | [CTLstarNonfiniteAudit.lean](03_CTLstar_no_finite_fixed_template_axiomatization/lean/CTLstarNonfiniteAudit.lean) |
 | 04 | [ATLstarPastAudit.lean](04_ATLstar_with_past_fixed_template_axiomatization/lean/ATLstarPastAudit.lean) |
+| 05 | [ATLstarOptAudit.lean](05_ATLstar_double_exponential_proof_construction/lean/ATLstarOptAudit.lean) |
 
 The audit modules check theorem statements and use `#print axioms` to report their axiom dependencies. The PowerShell scripts write build and audit logs to each project's `logs/` directory.
 

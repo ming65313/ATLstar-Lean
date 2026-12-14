@@ -1,0 +1,14 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"type": "path",
+   "scope": "",
+   "name": "atlstar",
+   "manifestFile": "lake-manifest.json",
+   "inherited": false,
+   "dir": "../../01_ATLstar_finite_axiomatization/lean",
+   "copy": false,
+   "configFile": "lakefile.toml"}],
+ "name": "atlstaropt",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

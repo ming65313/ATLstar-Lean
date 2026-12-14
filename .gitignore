@@ -6,3 +6,15 @@
 *.olean
 *.ilean
 *.trace
+
+# Local TeX sources and build products
+*.tex
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
